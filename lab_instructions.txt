@@ -24,25 +24,33 @@ For this challenge you’ll be planning and implementing a formatting strategy f
 	// added <br> tag to create new line within the p elements
 
 4.	Determining emphasis
-	     a.	Applies to: next.html
-	     b.	In the file next.html examine the four pieces of advice in the Learning Web Design section. Determine how to best emphasize the first line in each paragraph. Think about ways that you could isolate that line or emphasize it in a way that denotes its importance to the rest of the paragraph.
-             c.	In the last advice paragraph (“break things”), display the quotes in italics. In the same paragraph, emphasize the last line “Always challenge yourself” so that it’s importance is indicated.
-	     d.	In the list of resources below the advice section, make sure all top-level list items appear in bold.
+	a.	Applies to: next.html
+	b.	In the file next.html examine the four pieces of advice in the Learning Web Design section. Determine how to best emphasize the first line in each paragraph. Think about ways that you could isolate that line or emphasize it in a way that denotes its importance to the rest of the paragraph.
+		c.	In the last advice paragraph (“break things”), display the quotes in italics. In the same paragraph, emphasize the last line “Always challenge yourself” so that it’s importance is indicated.
+	d.	In the list of resources below the advice section, make sure all top-level list items appear in bold.
+
+	// first three paragraph titles ive made bold with <strong></strong>
+	// last paragraph title in italic <i></i> along with strong tag
+	// im not sure what you mean by top level items but i assume its the first three items under "web design resources" 
+
 			
 5.	Displaying special characters
-	     a.	Applies to: reference.html
-	     b.	Scroll down and find the table that displays common named character entities.
-	     c.	Preview the page in a browser, and using the table as a reference, add the appropriate entity into the first table cell to provide an example of that character.
-	     d.	In the definition for Elements, wrap the word "tags" in quotes using a left and right quote special character.
+	a.	Applies to: reference.html
+	b.	Scroll down and find the table that displays common named character entities.
+	c.	Preview the page in a browser, and using the table as a reference, add the appropriate entity into the first table cell to provide an example of that character.
+	d.	In the definition for Elements, wrap the word "tags" in quotes using a left and right quote special character.
+
+// done
+
 			
 6.	Inserting Images
-	     a.	Applies to: index.htmll
-	     b.	Examine the existing image at the top of the page. Note the class “flowRight” which is used by CSS to control styling. You’ll learn more about this in the chapter on CSS.
-	     c.	Scroll down until you locate the paragraph “Shortly After the 1.0 specification…” At the beginning of that paragraph insert an image that:
-                  i.	points to the 200px-W3C_icon.png in the images directory
-                  ii.	uses the alt text “W3C logo”
-		  iii.	passes the value of 200 for width, and 136 for height
-		  iv.	applies a class of “flowLeft”			
-					
-
+	a.	Applies to: index.html
+	b.	Examine the existing image at the top of the page. Note the class “flowRight” which is used by CSS to control styling. You’ll learn more about this in the chapter on CSS.
+	c.	Scroll down until you locate the paragraph “Shortly After the 1.0 specification…” At the beginning of that paragraph insert an image that:
+		i.	points to the 200px-W3C_icon.png in the images directory
+		ii.	uses the alt text “W3C logo”
+		iii.	passes the value of 200 for width, and 136 for height
+		iv.	applies a class of “flowLeft”			
+			
+	// done
 
